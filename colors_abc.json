@@ -1,5 +1,18 @@
 [
   {
+  "name": "Y22559",
+  "image": "ЗДЕСЬ_ТВОЯ_СУЩЕСТВУЮЩАЯ_ССЫЛКА",
+  "colorName": "Anodic Bronze Металлик",
+  "productInfo": {
+    "fullCode": "Y22559 INT2525MAT STEELBRONZE2 SM30 20KG",
+    "collection": "OneАрх",
+    "weatherResistance": "Да",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Гладкая"
+  }
+}
+  {
     "name": "7047(30)",
     "image": "7047(30).jpg"
   },
