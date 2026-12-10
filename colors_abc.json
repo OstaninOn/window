@@ -1,5 +1,18 @@
 [
   {
+  "name": "YW3614",
+  "image": "YW3614.jpg",
+  "colorName": "Black Sapphire",
+  "productInfo": {
+   "fullCode": "YW3614 INT D2525 SAB BLUE 2600 FO10 20KG",
+    "collection": "OneАрх",
+    "weatherResistance": "Да",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Муар"
+  }
+},
+  {
   "name": "YW1009",
   "image": "YW1009.jpg",
   "colorName": "Antique Copper",
