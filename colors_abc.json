@@ -1,10 +1,23 @@
 [
+  {
+  "name": "YW1009",
+  "image": "YW1009.jpg",
+  "colorName": "Antique Copper",
+  "productInfo": {
+   "fullCode": "YW1009 INT D2525 SATIN COPPER SM50 20KG",
+    "collection": "OneАрх",
+    "weatherResistance": "Да",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Полу-глянцевая",
+    "surface": "Гладкая"
+  }
+},
 {
   "name": "Y22139",
   "image": "Y22139.jpeg",
   "colorName": "Anodic Gold",
   "productInfo": {
-   "fullCode": "Y22139 INTD2525MATT ANODIKGOLD SM25 20KG",
+   "fullCode": "Y22139 INT D2525 MATT ANODIKGOLD SM25 20KG",
     "collection": "OneАрх",
     "weatherResistance": "Да",
     "series": "Int D2525, повышенной долговечности",
