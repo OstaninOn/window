@@ -562,8 +562,17 @@
     "image": "YW354F.jpeg"
   },
   {
-    "name": "YW355F",
-    "image": "YW355F.jpeg"
+    "name": "YW355F(Y23009)",
+    "image": "YW355F.jpeg",
+    "colorName": "Gris 2900 sable",
+  "productInfo": {
+   "fullCode": "Y23009/20KG D2525 GO ME GRIS 2900",
+    "weatherResistance": "Да",
+    "collection": "Металлик",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Муар"
+  }
   },
   {
     "name": "YW356F(Y23909)",
