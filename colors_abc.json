@@ -485,8 +485,18 @@
     "image": "YW201E.jpeg"
   },
   {
-    "name": "YW255F",
+    "name": "Y22999 (YW255F)",
     "image": "YW255F.png"
+    "colorName": "Golden Beach",
+  "productInfo": {
+   "fullCode": "Y22999 D2525 MAT GOLDBEACH SM25 20KG",
+    "weatherResistance": "Да",
+    "collection": "Anodic",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Гладкая"
+  }
+},
   },
   {
     "name": "YW261I",
