@@ -654,8 +654,17 @@
     "image": "YW382I.jpeg"
   },
   {
-    "name": "YW383I",
-    "image": "YW383I.jpeg"
+    "name": "YW383I (Y23839)",
+    "image": "YW383I.jpeg",
+    "colorName": "Noir 2300 Sablé",
+  "productInfo": {
+   "fullCode": "YW383I D2525 NOIR 2300 SABLE BOND FUTURA",
+    "weatherResistance": "Да",
+    "collection": "OneАрх",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Муар"
+  }
   },
   {
     "name": "YW387I",
