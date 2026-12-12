@@ -467,7 +467,16 @@
   },
   {
     "name": "Y2217F",
-    "image": "Y2217F.jpeg"
+    "image": "Y2217F.jpeg",
+  "colorName": "Steel Bronze 2",
+  "productInfo": {
+   "fullCode": "Y22559 INT2525MAT STEELBRONZE2 SM30 20KG",
+    "weatherResistance": "Да",
+    "collection": "OneАрх",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Гладкая"
+  }
   },
   {
     "name": "Y22209",
