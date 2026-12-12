@@ -1,6 +1,19 @@
 [
   
   {
+  "name": "Y52009",
+  "image": "Y52009.JPG",
+  "colorName": "Pearlstar",
+  "productInfo": {
+   "fullCode": "Y52009 INT D2525 MATT PEARL WH SM30 25KG",
+    "weatherResistance": "Да",
+    "collection": "OneАрх",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Гладкая"
+  }
+},
+  {
   "name": "YW3879",
   "image": "YW3879.JPG",
   "colorName": "Ordos 2525 Sablé",
