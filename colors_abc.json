@@ -601,8 +601,17 @@
   }
   },
   {
-    "name": "YW359F",
-    "image": "YW359F.jpeg"
+    "name": "YW359F(Y23599)",
+    "image": "YW359F.jpeg",
+    "colorName": "Morion",
+  "productInfo": {
+   "fullCode": "Y23599 INTD2525 TXA NOIR 2100 FA8 20KG",
+    "weatherResistance": "Да",
+    "collection": "OneАрх",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Муар"
+  }
   },
   {
     "name": "YW360F",
