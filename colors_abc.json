@@ -1,6 +1,19 @@
 [
   
   {
+  "name": "YW3879",
+  "image": "YW3879.JPG",
+  "colorName": "Ordos 2525 Sablé",
+  "productInfo": {
+   "fullCode": "YW3879 INT D2525 TEX ORDOS FA8 20KG",
+    "weatherResistance": "Да",
+    "collection": "Futura",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Муар"
+  }
+},
+  {
   "name": "S23099",
   "image": "S23099.JPG",
   "colorName": "GALENA",
