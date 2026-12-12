@@ -3,11 +3,13 @@
   {
   "name": "S22129",
   "image": "S22129.JPG",
-  "colorName": "SILVER GREY Metallic",
+  "colorName": "SILVER GREY",
   "productInfo": {
    "fullCode": "S22129/20KG D1036 SILVER GREY 208 OP",
     "weatherResistance": "Да",
-    "series": "Int D1036, стандартной долговечности",
+    "collection": "Металлик",
+    "series": "Int D1036, стандартной oдолговечности",
+    "Химическая основа": "Полиэфирная атмосферостойкая"
     "gloss": "Матовая",
     "surface": "Гладкая"
   }
