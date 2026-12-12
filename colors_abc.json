@@ -1,6 +1,19 @@
 [
   
   {
+  "name": "S22249",
+  "image": "S22249.JPG",
+  "colorName": "SEAWAVE",
+  "productInfo": {
+   "fullCode": "S22249 INT D1036 MATT SEAWAVE SA30 20KG",
+    "weatherResistance": "Да",
+    "collection": "Проектная спецразработка",
+    "series": "Int D1036, стандартной долговечности",
+    "gloss": "Матовая",
+    "surface": "Гладкая"
+  }
+},
+  {
   "name": "Y52009",
   "image": "Y52009.JPG",
   "colorName": "Pearlstar",
