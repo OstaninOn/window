@@ -1,6 +1,19 @@
 [
   
   {
+  "name": "S23099",
+  "image": "S23099.JPG",
+  "colorName": "GALENA",
+  "productInfo": {
+   "fullCode": "S23099 INT 1036 SAB SILVER 108 FM25 20KG",
+    "weatherResistance": "Да",
+    "collection": "OneАрх",
+    "series": "Int D1036, стандартной долговечности",
+    "gloss": "Матовая",
+    "surface": "Муар"
+  }
+},
+  {
   "name": "S22129",
   "image": "S22129.JPG",
   "colorName": "SILVER GREY",
