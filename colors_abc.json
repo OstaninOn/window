@@ -321,7 +321,16 @@
   },
   {
     "name": "SJ7009",
-    "image": "SJ7009.png"
+    "image": "SJ7009.png",
+    "colorName": "PANTONE 300C",
+  "productInfo": {
+    "fullCode": "SJ7009 INT D1036 SAT PANT 300C SN60 20KG",
+    "collection": "Вне помещений",
+    "weatherResistance": "Да",
+    "series": "Interpon D1036",
+    "gloss": "Матовая",
+    "surface": "Гладкая"
+  }
   },
   {
     "name": "SM3049",
