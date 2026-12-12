@@ -486,7 +486,7 @@
   },
   {
     "name": "Y22999 (YW255F)",
-    "image": "YW255F.png"
+    "image": "YW255F.png",
     "colorName": "Golden Beach",
   "productInfo": {
    "fullCode": "Y22999 D2525 MAT GOLDBEACH SM25 20KG",
@@ -496,7 +496,6 @@
     "gloss": "Матовая",
     "surface": "Гладкая"
   }
-},
   },
   {
     "name": "YW261I",
