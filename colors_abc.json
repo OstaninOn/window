@@ -346,6 +346,16 @@
   {
     "name": "Y22099",
     "image": "Y22099.jpeg"
+    "colorName": "BRONZE",
+  "productInfo": {
+   "fullCode": "Y22099/20KG D2525 ALU BRONZE 03 OP",
+    "collection": "OneАрх",
+    "weatherResistance": "Да",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Гладкая"
+  }
+},
   },
   {
     "name": "Y2211I",
