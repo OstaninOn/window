@@ -570,8 +570,17 @@
     "image": "YW356F.jpeg"
   },
   {
-    "name": "YW358F",
-    "image": "YW358F.jpeg"
+    "name": "YW358F (Y23589)",
+    "image": "YW358F.jpeg",
+    "colorName": "Gris 2500 Sable",
+  "productInfo": {
+   "fullCode": "Y23589 INT D2525 TEX GRIS 2500 FA7 20KG",
+    "weatherResistance": "Да",
+    "collection": "OneАрх",
+    "series": "Int D2525, повышенной долговечности",
+    "gloss": "Матовая",
+    "surface": "Муар"
+  }
   },
   {
     "name": "YW359F",
