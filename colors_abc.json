@@ -566,8 +566,17 @@
     "image": "YW355F.jpeg"
   },
   {
-    "name": "YW356F",
-    "image": "YW356F.jpeg"
+    "name": "YW356F(Y23909)",
+    "image": "YW356F.jpeg",
+    "colorName": "Gris 2800 Sable",
+  "productInfo": {
+   "fullCode": "Y23909 INT D2525 TEXT MULBERRY FM8 20KG",
+    "weatherResistance": "Да",
+    "collection": "Futura",
+    "series": "Int D1036, стандартной долговечности",
+    "gloss": "Матовая",
+    "surface": "Муар"
+  }
   },
   {
     "name": "YW358F (Y23589)",
