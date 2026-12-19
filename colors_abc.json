@@ -1,5 +1,17 @@
 [
-  
+   {
+  "name": "S22149",
+  "image": "S22149.JPG",
+  "colorName": "SILVER GREY",
+  "productInfo": {
+   "fullCode": "S22149 INT D1036 MATT SILVER SA30 20KG",
+    "weatherResistance": "Да",
+    "collection": "Metallic",
+    "series": "Int D1036, стандартной долговечности",
+    "gloss": "Матовая",
+    "surface": "Гладкая"
+  }
+},
   {
   "name": "S22249",
   "image": "S22249.JPG",
